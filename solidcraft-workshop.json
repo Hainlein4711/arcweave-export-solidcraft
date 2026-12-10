@@ -3,17 +3,34 @@
   "id": "arcweave-export",
   "name": "ArcWeave Exporter",
   "kind": "plugin",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "licence": "Apache-2.0",
   "min_app_version": "0.50.0",
   "summary": "Export non-planar G-code, .gcode3mf, strand STL, and flow-heatmap GLB from SolidCraft.",
   "description": "README.md",
   "category": "tools",
-  "tags": ["non-planar", "3d-printing", "gcode", "3mf", "exporter", "klipper", "slicer"],
+  "tags": [
+    "non-planar",
+    "3d-printing",
+    "gcode",
+    "3mf",
+    "exporter",
+    "klipper",
+    "slicer"
+  ],
   "permissions": [],
   "files": [
-    { "asset": "arcweave-export-0.1.0.zip", "role": "package" },
-    { "path": "images/demo-strand-wall.png", "role": "image" },
-    { "path": "images/demo-wave-vase.png", "role": "image" }
+    {
+      "asset": "arcweave-export-0.2.0.zip",
+      "role": "package"
+    },
+    {
+      "path": "images/demo-strand-wall.png",
+      "role": "image"
+    },
+    {
+      "path": "images/demo-wave-vase.png",
+      "role": "image"
+    }
   ]
 }
