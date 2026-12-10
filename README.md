@@ -16,7 +16,9 @@ Official SolidCraft Workshop & single-ZIP release mirror for the **ArcWeave Expo
    ```
    *(or `https://github.com/Hainlein4711/arcweave-export-solidcraft`)*
 2. Review the requested permissions and click **Install**.
-3. Also install **`Hainlein4711/arcweave-solidcraft`** if you want in-document `configure`, `diagnostics`, and custom `MachineProfile` storage.
+3. Also install **`Hainlein4711/arcweave-solidcraft`**: it stores the settings in the design (`configure`), checks them (`diagnostics`), shows the toolpath in SolidCraft (`preview`) and keeps your own `MachineProfile`.
+
+Step-by-step guide with pictures: [SOLIDCRAFT-QUICKSTART.md](https://github.com/Hainlein4711/ArcWeave/blob/main/docs/SOLIDCRAFT-QUICKSTART.md)
 
 ## Supported Export Formats (`formats@0.2`)
 
