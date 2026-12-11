@@ -3,7 +3,7 @@
   "id": "arcweave-export",
   "name": "ArcWeave Exporter",
   "kind": "plugin",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "licence": "Apache-2.0",
   "min_app_version": "0.50.0",
   "summary": "Export non-planar G-code, .gcode3mf, strand STL, and flow-heatmap GLB from SolidCraft.",
@@ -21,7 +21,7 @@
   "permissions": [],
   "files": [
     {
-      "asset": "arcweave-export-0.2.0.zip",
+      "asset": "arcweave-export-0.3.0.zip",
       "role": "package"
     },
     {
