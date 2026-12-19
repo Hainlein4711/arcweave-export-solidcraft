@@ -33,6 +33,8 @@ Step-by-step guide with pictures: [SOLIDCRAFT-QUICKSTART.md](https://github.com/
 
 ![ArcWeave Non-Planar Wave Vase](images/demo-wave-vase.png)
 
+![ArcWeave Non-Planar Dome](images/demo-nonplanar-dome.png)
+
 > [!WARNING]
 > Non-planar and free-strand toolpaths move X, Y, and Z simultaneously. Always verify generated G-code in a previewer, adapt your `MachineProfile` / print-head collision envelope, and supervise initial runs. Provided **"AS IS"** without warranty (`MIT OR Apache-2.0`).
 
