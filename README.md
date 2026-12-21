@@ -40,6 +40,11 @@ Step-by-step guide with pictures: [SOLIDCRAFT-QUICKSTART.md](https://github.com/
 > [!WARNING]
 > Non-planar and free-strand toolpaths move X, Y, and Z simultaneously. Always verify generated G-code in a previewer, adapt your `MachineProfile` / print-head collision envelope, and supervise initial runs. Provided **"AS IS"** without warranty (`MIT OR Apache-2.0`).
 
+## Works well with
+
+- **[ArcWeave](https://workshop.solidcraft.io/plugin/hainlein/arcweave)** — Configure, validate, and preview non-planar toolpaths directly inside SolidCraft.
+- **[FDM Toolkit](https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit)** — Check CAD body geometry and print readiness before exporting toolpaths.
+
 ## Feedback & Questions
 
 Have you tried ArcWeave Exporter on a part or slicer? Leave a comment on the [Workshop page](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export) or open an issue on [Hainlein4711/ArcWeave](https://github.com/Hainlein4711/ArcWeave/issues). Every comment is read and answered.
