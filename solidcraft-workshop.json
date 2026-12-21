@@ -3,10 +3,10 @@
   "id": "arcweave-export",
   "name": "ArcWeave Exporter",
   "kind": "plugin",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "licence": "Apache-2.0",
   "min_app_version": "0.50.0",
-  "summary": "Part 2/2: Export non-planar G-code, .gcode.3mf, strand STL & flow-heatmap GLB. Pair with the ArcWeave plugin to configure & preview.",
+  "summary": "Writes ArcWeave's non-planar toolpaths as G-code, .gcode.3mf, strand STL and flow-heatmap GLB. Needs the ArcWeave plugin to set up and preview the print.",
   "description": "README.md",
   "category": "tools",
   "tags": [
@@ -21,8 +21,12 @@
   "permissions": [],
   "files": [
     {
-      "asset": "arcweave-export-0.4.2.zip",
+      "asset": "arcweave-export-0.4.3.zip",
       "role": "package"
+    },
+    {
+      "path": "images/workshop-card.png",
+      "role": "image"
     },
     {
       "path": "images/demo-strand-wall.png",
