@@ -40,6 +40,10 @@ Step-by-step guide with pictures: [SOLIDCRAFT-QUICKSTART.md](https://github.com/
 > [!WARNING]
 > Non-planar and free-strand toolpaths move X, Y, and Z simultaneously. Always verify generated G-code in a previewer, adapt your `MachineProfile` / print-head collision envelope, and supervise initial runs. Provided **"AS IS"** without warranty (`MIT OR Apache-2.0`).
 
+## In SolidCraft
+
+![ArcWeave Exporter in SolidCraft](images/in-app.png)
+
 ## Works well with
 
 - **[ArcWeave](https://workshop.solidcraft.io/plugin/hainlein/arcweave)** — Configure, validate, and preview non-planar toolpaths directly inside SolidCraft.
